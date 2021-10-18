@@ -15,6 +15,7 @@ The GCSC software will then calculate the per-gene heritability explained by the
 * --N: Sample size of GWAS
 * --tissues: Optional flag for use if the user only wants to run GCSC on a subset of tissues.
 * --out: Directory for output file
+* --joint: Run a joint regression of all gene sets in the geneSets file instead of each one individually
 
 # Explanation of parameters
 * TWAS summary statistics: These must be in the [FUSION](http://gusevlab.org/projects/fusion/) output format, which must include the columns "FILE","CHR","P0","TWAS.Z". FUSION can only be run on one chromosome and one tissue at a time. As a result, there will be 23 files (22 chromosomes + 1 file containing both chromosome 6 plus the MHC) for each tissue. These files will end with the ".dat" extension. 
