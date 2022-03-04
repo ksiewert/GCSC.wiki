@@ -16,7 +16,8 @@ This can be done in python by putting all imputed expression values into a numpy
  np.corrcoef(expMatrix)**2
 ```
 
-## 4.**Set correlation values at genes >2MB from each other to zero. This is to reduce noise in the co-regulation score estimate. Somes ample code to do this is:
+## 4. **Set correlation values at genes >2MB from each other to zero.**
+ This is to reduce noise in the co-regulation score estimate. Some sample code to do this is:
 ```
 def getAllGenesNearEachOther(dist,allGenes,tissue):
     pos = np.loadtxt("genes.pos",skiprows=1,dtype=str)
@@ -39,7 +40,7 @@ def getAllGenesNearEachOther(dist,allGenes,tissue):
     corr2[np.where(c==False)] = 0
 ```
 
-## **Apply bias correction to diagonal elements**
+## 5. **Apply bias correction to diagonal elements**
 ```
 d = np.diag_indices_from(corr2)
 ratio = np.minimum(np.maximum(0,np.array(r2s)[indices2]),np.array(hsqs)[indices2])/np.array(hsqs)[indices2]
