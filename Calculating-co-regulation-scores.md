@@ -1,3 +1,6 @@
+### Note: this page is a work-in-progress. Additional explanation to come.
+
+
 ## 1. **Compute gene models**
  Instructions for how to do this are available under "Computing your own functional weights" on the [FUSION webpage](http://gusevlab.org/projects/fusion/).
 
